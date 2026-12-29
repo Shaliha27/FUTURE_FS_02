@@ -1,16 +1,79 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Client Lead Management System
 
-Currently, two official plugins are available:
+A web-based CRM application developed as part of the Future Interns Full Stack Web Development Internship – Task 2.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Overview
 
-## React Compiler
+The Client Lead Management System helps administrators manage client leads in one place. It allows admins to add, view, search, update, and delete leads while maintaining notes and follow-up dates.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+### Frontend
+- React.js
+- Vite
+- HTML
+- CSS
+- JavaScript
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend
+- Node.js
+- Express.js
+- MySQL
+- JWT Authentication
+- bcryptjs
+
+## Features
+
+- Admin Login and Logout
+- Secure JWT Authentication
+- Dashboard with lead statistics
+- Add new leads
+- View all leads
+- Search leads by name or email
+- Update lead status
+- Add notes and follow-up dates
+- View saved notes
+- Delete leads
+
+## Project Structure
+
+- backend – Server-side application and API
+- frontend – React user interface
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Shaliha27/FUTURE_FS_02.git
+```
+
+### 2. Backend Setup
+
+```bash
+cd FUTURE_FS_02/backend
+npm install
+```
+
+Create a `.env` file inside the backend folder and configure your database credentials and JWT secret.
+
+### 3. Frontend Setup
+
+Open another terminal:
+
+```bash
+cd FUTURE_FS_02/frontend
+npm install
+npm run dev
+```
+
+### 4. Start the Backend
+
+```bash
+npm run dev
+```
+
+## Project Status
+
+Completed – Future Interns Task 2.
